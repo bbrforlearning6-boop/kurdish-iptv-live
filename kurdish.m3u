@@ -1,9 +1,5 @@
 #EXTM3U
-#PLAYLIST:my-playlist
-# Built with the CODECS.COM Playlist Builder
-
-#EXTINF:-1 tvg-id="AVAMedia.iq@HD" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69" group-title="Undefined",AVA Media (1080p)
-http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
+#PLAYLIST:Checked by CODECS.COM M3U Checker
 
 #EXTINF:-1 tvg-id="RudawTV.iq@SD" tvg-logo="https://www.rudaw.net/rudaw-logo.png?dpl=606b827" group-title="News",Rudaw TV (1080p)
 https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
@@ -83,377 +79,87 @@ https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4Kurd.fr@SD" tvg-logo="https://www.aparatchi.com/images/chanells-logo/4kurd.svg" group-title="Music",4Kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="AfarinBaxcha.iq@SD" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="Kids",Afarin Baxcha (1080p)
-https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AlIraqiaKurdish.iq@HD" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="Undefined",Al Iraqia Kurdish (720p)
 https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
 
 #EXTINF:-1 tvg-id="AmozhgaryTV.iq@SD" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="Religious",Amozhgary TV
 https://app-live.org/live/3268334b/index.m3u8
 
-#EXTINF:-1 tvg-id="AryenTV.se@SD" tvg-logo="https://i.imgur.com/hIhzT7t.png" group-title="Undefined",Aryen TV (1080p) [Not 24/7]
-https://aryen.tv/live/tv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AtrakTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/960px-Bojnourd_ATRAK_TV.svg.png" group-title="General",Atrak TV (576p)
 https://ncdn.telewebion.ir/atrak/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="Music",Med Muzik (1080p)
-http://54.36.110.140/live3/live3.m3u8
 
 #EXTINF:-1 tvg-id="NRTTV.iq@SD" tvg-logo="https://i.imgur.com/uGKGtbW.png" group-title="News",NRT TV (720p) [Not 24/7]
 https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ZoomNews.us@SD" http-referrer="https://zoomnews.info/" tvg-logo="https://t4.ftcdn.net/jpg/03/88/22/21/360_F_388222175_D6PTsMoUyegpPJ63zvkecPsZAttc95mD.jpg" group-title="News",Zoom News (720p)
-#EXTVLCOPT:http-referrer=https://zoomnews.info/
-https://live.zoomnews.info/live/Zoom_playlist.m3u8
-
-#EXTINF:-1 tvg-id="4Kurd.fr@SD" tvg-logo="https://www.aparatchi.com/images/chanells-logo/4kurd.svg" group-title="IPTV-org Kurdish",4Kurd
-https://4kuhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AfarinBaxcha.iq@SD" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="IPTV-org Kurdish",Afarin Baxcha (1080p)
-https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="IPTV-org Kurdish",Afarin TV (720p) [Not 24/7]
-https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AlIraqiaKurdish.iq@HD" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="IPTV-org Kurdish",Al Iraqia Kurdish (720p)
-https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
-#EXTINF:-1 tvg-id="AmozhgaryTV.iq@SD" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="IPTV-org Kurdish",Amozhgary TV
-https://app-live.org/live/3268334b/index.m3u8
-#EXTINF:-1 tvg-id="AryenTV.se@SD" tvg-logo="https://i.imgur.com/hIhzT7t.png" group-title="IPTV-org Kurdish",Aryen TV (1080p) [Not 24/7]
-https://aryen.tv/live/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="AtrakTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/960px-Bojnourd_ATRAK_TV.svg.png" group-title="IPTV-org Kurdish",Atrak TV (576p)
-https://ncdn.telewebion.ir/atrak/live/playlist.m3u8
-#EXTINF:-1 tvg-id="AVAMedia.iq@HD" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69" group-title="IPTV-org Kurdish",AVA Media (1080p)
-http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
-#EXTINF:-1 tvg-id="AvarTV.iq@HD" tvg-logo="https://i.imgur.com/JazFBkW.jpeg" group-title="IPTV-org Kurdish",Avar TV (1080p)
-https://avr.host247.net/live/AvarTv/playlist.m3u8
-#EXTINF:-1 tvg-id="Channel8.iq@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" group-title="IPTV-org Kurdish",Channel8 (720p)
-https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="CiraTV.de@SD" tvg-logo="https://i.imgur.com/YFnmSLW.png" group-title="IPTV-org Kurdish",Cira TV (1080p)
-https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
-#EXTINF:-1 tvg-id="EmanTv.iq@HD" tvg-logo="https://i.imgur.com/QmgaPSi.png" group-title="IPTV-org Kurdish",EmanTv (1080p)
-https://avr.host247.net/live/emantv/playlist.m3u8
-#EXTINF:-1 tvg-id="FarmodaTV.iq@HD" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="IPTV-org Kurdish",FarmodaTV (1080p)
-https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="IlkeTV.tr@HD" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png" group-title="IPTV-org Kurdish",Ilke TV (1080p)
-https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 tvg-id="JinTV.nl@SD" tvg-logo="https://i.imgur.com/37ajg2j.png" group-title="IPTV-org Kurdish",Jin TV
-https://live.jintv.org/medialive/jintv.m3u8
-#EXTINF:-1 tvg-id="KomalaTV.se@SD" tvg-logo="https://i.imgur.com/D6KBLB8.png" group-title="IPTV-org Kurdish",Komala TV
-https://komhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="KurdChannel.iq@SD" tvg-logo="https://i.imgur.com/xPwzad9.png" group-title="IPTV-org Kurdish",Kurd Channel
-https://kurdchhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Kurdistan24.iq@SD" tvg-logo="https://i.imgur.com/9QWs2ms.png" group-title="IPTV-org Kurdish",Kurdistan 24 (1080p)
-https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
-#EXTINF:-1 tvg-id="Kurdsat.iq@SD" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="IPTV-org Kurdish",Kurdsat (1080p)
-https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 tvg-id="KurdsatNews.iq@SD" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="IPTV-org Kurdish",Kurdsat News (1080p)
-https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
-#EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="IPTV-org Kurdish",Med Muzik (1080p)
-http://54.36.110.140/live3/live3.m3u8
-#EXTINF:-1 tvg-id="Mixkurdy.iq@HD" tvg-logo="https://i.imgur.com/WHeH5i7.png" group-title="IPTV-org Kurdish",Mixkurdy (1080p)
-https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
-#EXTINF:-1 tvg-id="NRTTV.iq@SD" tvg-logo="https://i.imgur.com/uGKGtbW.png" group-title="IPTV-org Kurdish",NRT TV (720p) [Not 24/7]
-https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
-#EXTINF:-1 tvg-id="PayamTV.iq@SD" tvg-logo="https://i.imgur.com/qySEibb.png" group-title="IPTV-org Kurdish",Payam TV (1080p)
-https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
-#EXTINF:-1 tvg-id="RojavaTV.sy@SD" tvg-logo="https://i.imgur.com/42noysO.png" group-title="IPTV-org Kurdish",Rojava TV (1080p)
-https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
-#EXTINF:-1 tvg-id="RonahiTV.sy@SD" tvg-logo="https://i.imgur.com/JSvJpD8.png" group-title="IPTV-org Kurdish",Ronahi TV (1080p)
-https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
-#EXTINF:-1 tvg-id="RudawTV.iq@SD" tvg-logo="https://i.imgur.com/Zo3IWOn.png" group-title="IPTV-org Kurdish",Rudaw TV (1080p)
-https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
-#EXTINF:-1 tvg-id="SercemTV.tr@HD" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="IPTV-org Kurdish",Sercem TV (1080p)
-https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="SterkTV.be@SD" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="IPTV-org Kurdish",Sterk TV (1080p)
-https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
-#EXTINF:-1 tvg-id="TRTKurdi.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="IPTV-org Kurdish",TRT Kurdi (720p)
-https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="WaarTV.iq@SD" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="IPTV-org Kurdish",Waar TV (1080p)
-https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
-#EXTINF:-1 tvg-id="WestAzerbaijanTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png" group-title="IPTV-org Kurdish",West Azerbaijan TV (576p)
-https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Zagros24.iq@SD" tvg-logo="https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png" group-title="IPTV-org Kurdish",Zagros 24 (1080p)
-https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
-#EXTINF:-1 tvg-id="ZarokTV.tr@SD" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="IPTV-org Kurdish",Zarok TV (720p)
-https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ZoomNews.us@SD" tvg-logo="https://t4.ftcdn.net/jpg/03/88/22/21/360_F_388222175_D6PTsMoUyegpPJ63zvkecPsZAttc95mD.jpg" group-title="IPTV-org Kurdish",Zoom News (720p)
-#EXTVLCOPT:http-referrer=https://zoomnews.info/
-https://live.zoomnews.info/live/Zoom_playlist.m3u8
-#EXTINF:-1 tvg-name="Kurdmax Sorani" tvg-logo="https://kurdtvs.net/uploads/kurdmax.png" group-title="KurdTVs",Kurdmax Sorani
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/kurdmax.png" group-title="KurdTVs",Kurdmax Sorani
 https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8
-#EXTINF:-1 tvg-name="Kurdmax Kurmanci" tvg-logo="https://kurdtvs.net/uploads/kurdmax.png" group-title="KurdTVs",Kurdmax Kurmanci
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/kurdmax.png" group-title="KurdTVs",Kurdmax Kurmanci
 https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8
-#EXTINF:-1 tvg-name="NRT TV HD" tvg-logo="https://kurdtvs.net/uploads/nrttvhd.png" group-title="KurdTVs",NRT TV HD
-https://live20.bozztv.com/giatv/giatv-nrt/nrt/chunks.m3u8
-#EXTINF:-1 tvg-name="Kurdsat Tv" tvg-logo="https://kurdtvs.net/uploads/kurdsat.png" group-title="KurdTVs",Kurdsat Tv
-https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 tvg-name="Kurdsat Tv" tvg-logo="https://kurdtvs.net/uploads/kurdsat.png" group-title="KurdTVs",Kurdsat Tv (Alt 2)
-https://kurdsat.akamaized.net/hls/kurdsat.m3u8
-#EXTINF:-1 tvg-name="Rudaw TV Live" tvg-logo="https://kurdtvs.net/uploads/rudawhd.png" group-title="KurdTVs",Rudaw TV Live
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/rudawhd.png" group-title="KurdTVs",Rudaw TV Live
 https://live.rudaw.net/hls/rudaw-tv/master.m3u8
-#EXTINF:-1 tvg-name="Kurdmax Show" tvg-logo="https://kurdtvs.net/uploads/files/03-10-2017-b83282e7-Kurdmaxshow.png" group-title="KurdTVs",Kurdmax Show
-https://stream.kurdmaxshow.tv/app/kurdmaxshow-sorani/llhls.m3u8
-#EXTINF:-1 tvg-name="Nrt2 HD" tvg-logo="https://kurdtvs.net/uploads/files/23-04-2016-c02c9b27-nrt2-hd-live-kurdtvs.png" group-title="KurdTVs",Nrt2 HD
-https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
-#EXTINF:-1 tvg-name="AVA TV" tvg-logo="https://kurdtvs.net/uploads/files/22-04-2019-c52af58b-avatv.png" group-title="KurdTVs",AVA TV
-https://ava2.store/upload/ava.m3u8
-#EXTINF:-1 tvg-name="Amozhgary TV" tvg-logo="https://kurdtvs.net/uploads/amozhgary.png" group-title="KurdTVs",Amozhgary TV
-https://app-live.org/live/3268334b/index.m3u8
-#EXTINF:-1 tvg-name="Kurdmax Show Kurmanci" tvg-logo="https://kurdtvs.net/uploads/files/03-10-2017-b83282e7-Kurdmaxshow.png" group-title="KurdTVs",Kurdmax Show Kurmanci
-http://31.14.40.139:1935/liveTrans/SHOW2/playlist.m3u8
-#EXTINF:-1 tvg-name="Speda TV" tvg-logo="https://kurdtvs.net/uploads/spedatv.png" group-title="KurdTVs",Speda TV
-https://spedanet.store/upload/images/spedahd.m3u8
-#EXTINF:-1 tvg-name="Kurdistan tv" tvg-logo="https://kurdtvs.net/uploads/kurdistantv.png" group-title="KurdTVs",Kurdistan tv
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/kurdistantv.png" group-title="KurdTVs",Kurdistan tv
 https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Waar TV" tvg-logo="https://kurdtvs.net/uploads/files/25-02-2016-6b2f13a2-waartv.png" group-title="KurdTVs",Waar TV
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/25-02-2016-6b2f13a2-waartv.png" group-title="KurdTVs",Waar TV
 https://live.kwikmotion.com/waarmedialive/waarmedia.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Kurdsat News" tvg-logo="https://kurdtvs.net/uploads/kurdsatnews.png" group-title="KurdTVs",Kurdsat News
-https://kurdsat-news.akamaized.net/hls/kurdsat-news.m3u8
-#EXTINF:-1 tvg-name="Gali Kurdistan TV" tvg-logo="https://kurdtvs.net/uploads/kelikurdistan.png" group-title="KurdTVs",Gali Kurdistan TV
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/kelikurdistan.png" group-title="KurdTVs",Gali Kurdistan TV
 https://live.host247.net/gk/gksat/playlist.m3u8
-#EXTINF:-1 tvg-name="Khak TV" tvg-logo="https://kurdtvs.net/uploads/files/05-11-2016-bb32860d-khaktv-kurdtvs-live.png" group-title="KurdTVs",Khak TV
-http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8
-#EXTINF:-1 tvg-name="Afarin HD TV" tvg-logo="https://kurdtvs.net/uploads/files/04-04-2020-2f61aa2b-afarin-tv-hd-kurdtvs.png" group-title="KurdTVs",Afarin HD TV
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/04-04-2020-2f61aa2b-afarin-tv-hd-kurdtvs.png" group-title="KurdTVs",Afarin HD TV
 https://65f16f0fdfc51.streamlock.net:443/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Afarin HD TV" tvg-logo="https://kurdtvs.net/uploads/files/04-04-2020-2f61aa2b-afarin-tv-hd-kurdtvs.png" group-title="KurdTVs",Afarin HD TV (Alt 2)
-https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
-#EXTINF:-1 tvg-name="Payam tv" tvg-logo="https://kurdtvs.net/uploads/peyamtv.png" group-title="KurdTVs",Payam tv
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/peyamtv.png" group-title="KurdTVs",Payam tv
 https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
-#EXTINF:-1 tvg-name="Ronahi TV" tvg-logo="https://kurdtvs.net/uploads/ronahi.png" group-title="KurdTVs",Ronahi TV
-https://iko-streamline-live1.akamaized.net/RonahiTV/master.m3u8
-#EXTINF:-1 tvg-name="Sterk TV" tvg-logo="https://kurdtvs.net/uploads/sterk.png" group-title="KurdTVs",Sterk TV
-https://muzkurd.com/sterktv/sterk/playlist.m3u8
-#EXTINF:-1 tvg-name="Sterk TV" tvg-logo="https://kurdtvs.net/uploads/sterk.png" group-title="KurdTVs",Sterk TV (Alt 2)
-https://602ccc850c9bb.streamlock.net/sterktv/smil:sterk.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Kirkuk Satellite TV" tvg-logo="https://kurdtvs.net/uploads/files/04-04-2020-b3ecf288-kirkuktv-HD-kurdtvs.png" group-title="KurdTVs",Kirkuk Satellite TV
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/04-04-2020-b3ecf288-kirkuktv-HD-kurdtvs.png" group-title="KurdTVs",Kirkuk Satellite TV
 https://live.kirkuklive.live/hls/stream/index.m3u8
-#EXTINF:-1 tvg-name="Al Jazeera Documentary" tvg-logo="https://kurdtvs.net/uploads/files/13-10-2017-01324229-al-jazeera-documentary-kurdtv.png" group-title="KurdTVs",Al Jazeera Documentary
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/13-10-2017-01324229-al-jazeera-documentary-kurdtv.png" group-title="KurdTVs",Al Jazeera Documentary
 https://live-hls-web-ajd.getaj.net/AJD/03.m3u8
-#EXTINF:-1 tvg-name="TRT Kurdi TV" tvg-logo="https://kurdtvs.net/uploads/trtkurdi.png" group-title="KurdTVs",TRT Kurdi TV
-https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-name="Kurdmax Music HD" tvg-logo="https://kurdtvs.net/uploads/files/22-04-2019-bb4aecde-kurdmaxmusic.png" group-title="KurdTVs",Kurdmax Music HD
-http://31.14.40.139:1935/music/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Zarok TV Kurmanci" tvg-logo="https://kurdtvs.net/uploads/zaroktv.png" group-title="KurdTVs",Zarok TV Kurmanci
-https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Kanal D TV HD" tvg-logo="https://kurdtvs.net/uploads/files/29-06-2019-576bb159-kanal-d-kurdtvs.png" group-title="KurdTVs",Kanal D TV HD
-https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
-#EXTINF:-1 tvg-name="Zagros TV HD" tvg-logo="https://kurdtvs.net/uploads/zagros.png" group-title="KurdTVs",Zagros TV HD
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/zagros.png" group-title="KurdTVs",Zagros TV HD
 https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="MBC 3" tvg-logo="https://kurdtvs.net/uploads/files/25-02-2017-460a4299-mbc-3-kurdtvs-net.png" group-title="KurdTVs",MBC 3
-https://mbcbollywood-prod-dub-ak.akamaized.net/out/v1/d5bbe570e1514d3d9a142657d33d85e6/index_1.m3u8
-#EXTINF:-1 tvg-name="DW Eng" tvg-logo="https://kurdtvs.net/uploads/files/29-05-2017-e292f206-dw-english-kurdtvs.net.png" group-title="KurdTVs",DW Eng
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/29-05-2017-e292f206-dw-english-kurdtvs.net.png" group-title="KurdTVs",DW Eng
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
-#EXTINF:-1 tvg-name="Star TV HD" tvg-logo="https://kurdtvs.net/uploads/files/11-03-2019-f5816467-star-tv-hd-live-kurdtvs.png" group-title="KurdTVs",Star TV HD
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/11-03-2019-f5816467-star-tv-hd-live-kurdtvs.png" group-title="KurdTVs",Star TV HD
 https://dogus-live.daioncdn.net/startv/playlist.m3u8
-#EXTINF:-1 tvg-name="MBC Iraq" tvg-logo="https://kurdtvs.net/uploads/files/28-03-2019-26b94a89-mbc-iraq-kurdtvs-live_.png" group-title="KurdTVs",MBC Iraq
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/manifest/video/720p1750kbps/video.m3u8
-#EXTINF:-1 tvg-name="TRT Çocuk" tvg-logo="https://kurdtvs.net/uploads/files/10-11-2016-fada8011-trt-cocuk-kurdtvs.png" group-title="KurdTVs",TRT Çocuk
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/10-11-2016-fada8011-trt-cocuk-kurdtvs.png" group-title="KurdTVs",TRT Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-name="RT" tvg-logo="https://kurdtvs.net/uploads/files/29-05-2017-dd712c18-russia-today-kurdtvs.net.png" group-title="KurdTVs",RT
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/29-05-2017-dd712c18-russia-today-kurdtvs.net.png" group-title="KurdTVs",RT
 https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
-#EXTINF:-1 tvg-name="Islam Channel" tvg-logo="https://kurdtvs.net/uploads/files/06-06-2016-62f91b3a-islamchannel-kurdtvscom.png" group-title="KurdTVs",Islam Channel
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/06-06-2016-62f91b3a-islamchannel-kurdtvscom.png" group-title="KurdTVs",Islam Channel
 https://dtfe3weh30eb8.cloudfront.net/live11/islamtv_english/bitrate1.isml/bitrate1-audio_0=128000-video=2406976.m3u8
-#EXTINF:-1 tvg-name="France 24" tvg-logo="https://kurdtvs.net/uploads/files/10-11-2016-2fd2ad56-france24-kurdtvs.png" group-title="KurdTVs",France 24
-http://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
-#EXTINF:-1 tvg-name="Al Jazeera English" tvg-logo="https://kurdtvs.net/uploads/files/18-05-2016-2d026f66-aljazeeraen.png" group-title="KurdTVs",Al Jazeera English
-https://live-hls-web-aje.getaj.net/AJE/03.m3u8
-#EXTINF:-1 tvg-name="ABC News" tvg-logo="https://kurdtvs.net/uploads/files/20-06-2016-1996641e-abcnews-tv-kurdtvs-com.png" group-title="KurdTVs",ABC News
-https://content.uplynk.com/channel/3324f2467c414329b3b0cc5cd987b6be.m3u8
-#EXTINF:-1 tvg-name="Makkah Live" tvg-logo="https://kurdtvs.net/uploads/files/14-03-2016-04137c58-haramain.jpg" group-title="KurdTVs",Makkah Live
-http://m.live.net.sa:1935/live/quran/chunklist_w739544379.m3u8
-#EXTINF:-1 tvg-name="Spacetoon" tvg-logo="https://kurdtvs.net/uploads/files/25-02-2017-50f00da0-spacetoon-kurdish-kurdtvs-net.png" group-title="KurdTVs",Spacetoon
-https://streams.spacetoon.com/live/stchannel/smil:livesmil.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="MBC 1" tvg-logo="https://kurdtvs.net/uploads/files/25-02-2017-2f832b33-mbc1-Kurdtvs-net.png" group-title="KurdTVs",MBC 1
-https://d3o3cim6uzorb4.cloudfront.net/out/v1/0965e4d7deae49179172426cbfb3bc5e/index.m3u8
-#EXTINF:-1 tvg-name="Çira TV HD" tvg-logo="https://kurdtvs.net/uploads/ciratv.png" group-title="KurdTVs",Çira TV HD
-https://cira-tv.akamaized.net/hls/stream_0.m3u8
-#EXTINF:-1 tvg-name="Al Jazeera Arabic" tvg-logo="https://kurdtvs.net/uploads/files/18-05-2016-368cc121-aljazeeraar.png" group-title="KurdTVs",Al Jazeera Arabic
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/18-05-2016-368cc121-aljazeeraar.png" group-title="KurdTVs",Al Jazeera Arabic
 https://live-hls-web-aja.getaj.net/AJA/02.m3u8
-#EXTINF:-1 tvg-name="Teve2 HD" tvg-logo="https://kurdtvs.net/uploads/files/11-03-2019-37b1d95a-teve2-hd-live-kurdtvs.png" group-title="KurdTVs",Teve2 HD
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/11-03-2019-37b1d95a-teve2-hd-live-kurdtvs.png" group-title="KurdTVs",Teve2 HD
 https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
-#EXTINF:-1 tvg-name="Med Muzik TV" tvg-logo="https://kurdtvs.net/uploads/medmuzik.png" group-title="KurdTVs",Med Muzik TV
-http://54.36.110.140/live3/live3.m3u8
-#EXTINF:-1 tvg-name="Dubai One TV Movie" tvg-logo="https://kurdtvs.net/img/kurdtvs.com-noimg.png" group-title="KurdTVs",Dubai One TV Movie
-https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/chunklist_b1800000.m3u8
-#EXTINF:-1 tvg-name="Türkmeneli TV" tvg-logo="https://kurdtvs.net/uploads/files/01-03-2016-a4b2ff7e-turkmenelitv.jpg" group-title="KurdTVs",Türkmeneli TV
-http://116.203.71.169/hls/stream1.m3u8
-#EXTINF:-1 tvg-name="Sky News Arabia" tvg-logo="https://kurdtvs.net/uploads/files/08-05-2016-59da9274-nrtarabic.jpg" group-title="KurdTVs",Sky News Arabia
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/08-05-2016-59da9274-nrtarabic.jpg" group-title="KurdTVs",Sky News Arabia
 https://stream.skynewsarabia.com/hls/sna.m3u8
-#EXTINF:-1 tvg-name="DMAX HD" tvg-logo="https://kurdtvs.net/uploads/files/11-03-2019-17bbfaf3-dmax-hd-live-kurdtvs.png" group-title="KurdTVs",DMAX HD
-https://dogus-live.daioncdn.net/dmax/dmax_720p.m3u8
-#EXTINF:-1 tvg-name="Haber 61 HD" tvg-logo="https://kurdtvs.net/uploads/files/29-06-2019-8530c0c5-ahaber-kurdtvs-logo.png" group-title="KurdTVs",Haber 61 HD
-http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://kurdtvs.net/uploads/files/23-04-2016-429abcab-Discovery_Channel.png" group-title="KurdTVs",Discovery Channel
-http://185.22.183.147:8085/media/hls_183_147/discovery/index.m3u8
-#EXTINF:-1 tvg-name="Sada TV" tvg-logo="https://kurdtvs.net/img/kurdtvs.com-noimg.png" group-title="KurdTVs",Sada TV
-https://live20.bozztv.com/giatv/giatv-DniaTV/DniaTV/playlist.m3u8
-#EXTINF:-1 tvg-name="Bangxwazen Badinan" tvg-logo="https://kurdtvs.net/img/kurdtvs.com-noimg.png" group-title="KurdTVs",Bangxwazen Badinan
-http://bangxwazen.badinan.xyz:1935/live/Bangxwazen-Badinan/playlist.m3u8
-#EXTINF:-1 tvg-name="Mihrab TV" tvg-logo="https://kurdtvs.net/uploads/files/06-09-2018-61ae8100-zikrakani-bayanyan.png" group-title="KurdTVs",Mihrab TV
-http://baskhd.ddns.net:40/live/MihrabTV/chunklist_w1291413404.m3u8
-#EXTINF:-1 tvg-name="Gem TV" tvg-logo="https://kurdtvs.net/uploads/files/01-03-2016-a865207c-gemkurdtv.jpg" group-title="KurdTVs",Gem TV
-https://cdn-live.gemgroup.tv/live/gemtv.m3u8
-#EXTINF:-1 tvg-name="TRT Documentary" tvg-logo="https://kurdtvs.net/uploads/files/25-02-2017-3c46bf19-trt-belgesel-kurdtvs-net.png" group-title="KurdTVs",TRT Documentary
+
+#EXTINF:-1 tvg-logo="https://kurdtvs.net/uploads/files/25-02-2017-3c46bf19-trt-belgesel-kurdtvs-net.png" group-title="KurdTVs",TRT Documentary
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="SterkTV.be" tvg-name="Sterk TV" tvg-chno="457" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="Dearbulut Kurdish",Sterk TV (1080p)
+
+#EXTINF:-1 tvg-id="SterkTV.be" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="Dearbulut Kurdish",Sterk TV (1080p)
 https://zindi.sterk.tv/live/sterk.m3u8
-#EXTINF:-1 tvg-id="CiraTV.de" tvg-name="Cira TV" tvg-chno="1866" tvg-logo="https://i.imgur.com/YFnmSLW.png" group-title="Dearbulut Kurdish",Cira TV (1080p)
-https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
-#EXTINF:-1 tvg-id="4Kurd.fr" tvg-name="4Kurd" tvg-chno="2885" tvg-logo="https://www.aparatchi.com/images/chanells-logo/4kurd.svg" group-title="Dearbulut Kurdish",4Kurd
-https://4kuhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AfarinBaxcha.iq" tvg-name="Afarin Baxcha" tvg-chno="4510" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="Dearbulut Kurdish",Afarin Baxcha (1080p)
-https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-name="Afarin TV" tvg-chno="4511" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="Dearbulut Kurdish",Afarin TV (1080p)
-https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AlIraqiaKurdish.iq" tvg-name="Al Iraqia Kurdish" tvg-chno="4513" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="Dearbulut Kurdish",Al Iraqia Kurdish (720p)
-https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
-#EXTINF:-1 tvg-id="AmozhgaryTV.iq" tvg-name="Amozhgary TV" tvg-chno="4527" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="Dearbulut Kurdish",Amozhgary TV
-https://app-live.org/live/3268334b/index.m3u8
-#EXTINF:-1 tvg-id="AVAMedia.iq" tvg-name="AVA Media" tvg-chno="4529" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69" group-title="Dearbulut Kurdish",AVA Media (1080p)
+
+#EXTINF:-1 tvg-id="AVAMedia.iq" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69" group-title="Dearbulut Kurdish",AVA Media (1080p)
 https://ava002.xyz/upload/images/1080.m3u8
-#EXTINF:-1 tvg-id="AvarTV.iq" tvg-name="Avar TV" tvg-chno="4530" tvg-logo="https://i.imgur.com/JazFBkW.jpeg" group-title="Dearbulut Kurdish",Avar TV (1080p)
-https://avr.host247.net/live/AvarTv/playlist.m3u8
-#EXTINF:-1 tvg-id="Channel8.iq" tvg-name="Channel8" tvg-chno="4532" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" group-title="Dearbulut Kurdish",Channel8 (1080p)
-https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="EmanTv.iq" tvg-name="EmanTv" tvg-chno="4534" tvg-logo="https://i.imgur.com/QmgaPSi.png" group-title="Dearbulut Kurdish",EmanTv (1080p)
-https://avr.host247.net/live/emantv/playlist.m3u8
-#EXTINF:-1 tvg-id="FarmodaTV.iq" tvg-name="FarmodaTV" tvg-chno="4535" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="Dearbulut Kurdish",FarmodaTV (1080p)
-https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="KurdChannel.iq" tvg-name="Kurd Channel" tvg-chno="4545" tvg-logo="https://i.imgur.com/xPwzad9.png" group-title="Dearbulut Kurdish",Kurd Channel
-https://kurdchhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Kurdistan24.iq" tvg-name="Kurdistan 24" tvg-chno="4546" tvg-logo="https://i.imgur.com/9QWs2ms.png" group-title="Dearbulut Kurdish",Kurdistan 24 (1080p)
-https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
-#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-name="Kurdistan TV" tvg-chno="4547" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Dearbulut Kurdish",Kurdistan TV (720p)
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Kurdsat.iq" tvg-name="Kurdsat" tvg-chno="4548" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="Dearbulut Kurdish",Kurdsat (1080p)
-https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 tvg-id="KurdsatNews.iq" tvg-name="Kurdsat News" tvg-chno="4549" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="Dearbulut Kurdish",Kurdsat News (1080p)
-https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
-#EXTINF:-1 tvg-id="Mixkurdy.iq" tvg-name="Mixkurdy" tvg-chno="4556" tvg-logo="https://i.imgur.com/WHeH5i7.png" group-title="Dearbulut Kurdish",Mixkurdy (1080p)
-https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
-#EXTINF:-1 tvg-id="NRTTV.iq" tvg-name="NRT TV" tvg-chno="4557" tvg-logo="https://i.imgur.com/uGKGtbW.png" group-title="Dearbulut Kurdish",NRT TV (720p)
-https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
-#EXTINF:-1 tvg-id="PayamTV.iq" tvg-name="Payam TV" tvg-chno="4558" tvg-logo="https://i.imgur.com/qySEibb.png" group-title="Dearbulut Kurdish",Payam TV (1080p)
-https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
-#EXTINF:-1 tvg-id="RudawTV.iq" tvg-name="Rudaw TV" tvg-chno="4559" tvg-logo="https://i.imgur.com/Zo3IWOn.png" group-title="Dearbulut Kurdish",Rudaw TV (1080p)
-https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
-#EXTINF:-1 tvg-id="WaarTV.iq" tvg-name="Waar TV" tvg-chno="4563" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="Dearbulut Kurdish",Waar TV (1080p)
+
+#EXTINF:-1 tvg-id="WaarTV.iq" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="Dearbulut Kurdish",Waar TV (1080p)
 https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
-#EXTINF:-1 tvg-id="AtrakTV.ir" tvg-name="Atrak TV" tvg-chno="4581" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/960px-Bojnourd_ATRAK_TV.svg.png" group-title="Dearbulut Kurdish",Atrak TV (576p)
-https://ncdn.telewebion.ir/atrak/live/playlist.m3u8
-#EXTINF:-1 tvg-id="WestAzerbaijanTV.ir" tvg-name="West Azerbaijan TV" tvg-chno="4678" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png" group-title="Dearbulut Kurdish",West Azerbaijan TV (576p)
-https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
-#EXTINF:-1 tvg-id="JinTV.nl" tvg-name="Jin TV" tvg-chno="5810" tvg-logo="https://i.imgur.com/37ajg2j.png" group-title="Dearbulut Kurdish",Jin TV
-https://live.jintv.org/medialive/jintv.m3u8
-#EXTINF:-1 tvg-id="AryenTV.se" tvg-name="Aryen TV" tvg-chno="7404" tvg-logo="https://i.imgur.com/hIhzT7t.png" group-title="Dearbulut Kurdish",Aryen TV (1080p)
-https://aryen.tv/live/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="KomalaTV.se" tvg-name="Komala TV" tvg-chno="7472" tvg-logo="https://i.imgur.com/D6KBLB8.png" group-title="Dearbulut Kurdish",Komala TV
-https://komhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RojavaTV.sy" tvg-name="Rojava TV" tvg-chno="7784" tvg-logo="https://i.imgur.com/42noysO.png" group-title="Dearbulut Kurdish",Rojava TV (1080p)
-https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
-#EXTINF:-1 tvg-id="RonahiTV.sy" tvg-name="Ronahi TV" tvg-chno="7785" tvg-logo="https://i.imgur.com/JSvJpD8.png" group-title="Dearbulut Kurdish",Ronahi TV (1080p)
-https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
-#EXTINF:-1 tvg-id="IlkeTV.tr" tvg-name="Ilke TV" tvg-chno="7985" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png" group-title="Dearbulut Kurdish",Ilke TV (1080p)
-https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 tvg-id="MedMuzik.tr" tvg-name="Med Muzik" tvg-chno="8013" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="Dearbulut Kurdish",Med Muzik (1080p)
-http://54.36.110.140/live3/live3.m3u8
-#EXTINF:-1 tvg-id="SercemTV.tr" tvg-name="Sercem TV" tvg-chno="8042" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="Dearbulut Kurdish",Sercem TV (1080p)
-https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT Kurdi" tvg-chno="8071" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="Dearbulut Kurdish",TRT Kurdi (1440p)
-https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ZarokTV.tr" tvg-name="Zarok TV" tvg-chno="8093" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Dearbulut Kurdish",Zarok TV (1080p)
-https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ZoomNews.us" tvg-name="Zoom News" tvg-chno="10213" tvg-logo="https://t4.ftcdn.net/jpg/03/88/22/21/360_F_388222175_D6PTsMoUyegpPJ63zvkecPsZAttc95mD.jpg" group-title="Dearbulut Kurdish",Zoom News (1080p)
-#EXTVLCOPT:http-referrer=https://zoomnews.info/
-https://live.zoomnews.info/live/Zoom_playlist.m3u8
-#EXTINF:-1 tvg-id="4Kurd.fr@SD" tvg-logo="https://www.aparatchi.com/images/chanells-logo/4kurd.svg" group-title="IPTV-Free Kurdish",4Kurd
-https://4kuhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AfarinBaxcha.iq@SD" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="IPTV-Free Kurdish",Afarin Baxcha (1080p)
-https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="IPTV-Free Kurdish",Afarin TV (720p) [Not 24/7]
-https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AlIraqiaKurdish.iq@HD" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="IPTV-Free Kurdish",Al Iraqia Kurdish (720p)
-https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
-#EXTINF:-1 tvg-id="AmozhgaryTV.iq@SD" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="IPTV-Free Kurdish",Amozhgary TV
-https://app-live.org/live/3268334b/index.m3u8
-#EXTINF:-1 tvg-id="AryenTV.se@SD" tvg-logo="https://i.imgur.com/hIhzT7t.png" group-title="IPTV-Free Kurdish",Aryen TV (1080p) [Not 24/7]
-https://aryen.tv/live/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="AtrakTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/960px-Bojnourd_ATRAK_TV.svg.png" group-title="IPTV-Free Kurdish",Atrak TV (576p)
-https://ncdn.telewebion.ir/atrak/live/playlist.m3u8
-#EXTINF:-1 tvg-id="AVAMedia.iq@HD" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69" group-title="IPTV-Free Kurdish",AVA Media (1080p)
-http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
-#EXTINF:-1 tvg-id="AvarTV.iq@HD" tvg-logo="https://i.imgur.com/JazFBkW.jpeg" group-title="IPTV-Free Kurdish",Avar TV (1080p)
-https://avr.host247.net/live/AvarTv/playlist.m3u8
-#EXTINF:-1 tvg-id="Channel8.iq@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" group-title="IPTV-Free Kurdish",Channel8 (720p)
-https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="CiraTV.de@SD" tvg-logo="https://i.imgur.com/YFnmSLW.png" group-title="IPTV-Free Kurdish",Cira TV (1080p)
-https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
-#EXTINF:-1 tvg-id="EmanTv.iq@HD" tvg-logo="https://i.imgur.com/QmgaPSi.png" group-title="IPTV-Free Kurdish",EmanTv (1080p)
-https://avr.host247.net/live/emantv/playlist.m3u8
-#EXTINF:-1 tvg-id="FarmodaTV.iq@HD" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="IPTV-Free Kurdish",FarmodaTV (1080p)
-https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="IlkeTV.tr@HD" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png" group-title="IPTV-Free Kurdish",Ilke TV (1080p)
-https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 tvg-id="JinTV.nl@SD" tvg-logo="https://i.imgur.com/37ajg2j.png" group-title="IPTV-Free Kurdish",Jin TV
-https://live.jintv.org/medialive/jintv.m3u8
-#EXTINF:-1 tvg-id="KomalaTV.se@SD" tvg-logo="https://i.imgur.com/D6KBLB8.png" group-title="IPTV-Free Kurdish",Komala TV
-https://komhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="KurdChannel.iq@SD" tvg-logo="https://i.imgur.com/xPwzad9.png" group-title="IPTV-Free Kurdish",Kurd Channel
-https://kurdchhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Kurdistan24.iq@SD" tvg-logo="https://i.imgur.com/9QWs2ms.png" group-title="IPTV-Free Kurdish",Kurdistan 24 (1080p)
-https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
-#EXTINF:-1 tvg-id="Kurdsat.iq@SD" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="IPTV-Free Kurdish",Kurdsat (1080p)
-https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 tvg-id="KurdsatNews.iq@SD" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="IPTV-Free Kurdish",Kurdsat News (1080p)
-https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
-#EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="IPTV-Free Kurdish",Med Muzik (1080p)
-http://54.36.110.140/live3/live3.m3u8
-#EXTINF:-1 tvg-id="Mixkurdy.iq@HD" tvg-logo="https://i.imgur.com/WHeH5i7.png" group-title="IPTV-Free Kurdish",Mixkurdy (1080p)
-https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
-#EXTINF:-1 tvg-id="NRTTV.iq@SD" tvg-logo="https://i.imgur.com/uGKGtbW.png" group-title="IPTV-Free Kurdish",NRT TV (720p) [Not 24/7]
-https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
-#EXTINF:-1 tvg-id="PayamTV.iq@SD" tvg-logo="https://i.imgur.com/qySEibb.png" group-title="IPTV-Free Kurdish",Payam TV (1080p)
-https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
-#EXTINF:-1 tvg-id="RojavaTV.sy@SD" tvg-logo="https://i.imgur.com/42noysO.png" group-title="IPTV-Free Kurdish",Rojava TV (1080p)
-https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
-#EXTINF:-1 tvg-id="RonahiTV.sy@SD" tvg-logo="https://i.imgur.com/JSvJpD8.png" group-title="IPTV-Free Kurdish",Ronahi TV (1080p)
-https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
-#EXTINF:-1 tvg-id="RudawTV.iq@SD" tvg-logo="https://i.imgur.com/Zo3IWOn.png" group-title="IPTV-Free Kurdish",Rudaw TV (1080p)
-https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
-#EXTINF:-1 tvg-id="SercemTV.tr@HD" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="IPTV-Free Kurdish",Sercem TV (1080p)
-https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="SterkTV.be@SD" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="IPTV-Free Kurdish",Sterk TV (1080p)
-https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
-#EXTINF:-1 tvg-id="TRTKurdi.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="IPTV-Free Kurdish",TRT Kurdi (720p)
-https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="WaarTV.iq@SD" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="IPTV-Free Kurdish",Waar TV (1080p)
-https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
-#EXTINF:-1 tvg-id="WestAzerbaijanTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png" group-title="IPTV-Free Kurdish",West Azerbaijan TV (576p)
-https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Zagros24.iq@SD" tvg-logo="https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png" group-title="IPTV-Free Kurdish",Zagros 24 (1080p)
-https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
-#EXTINF:-1 tvg-id="ZarokTV.tr@SD" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="IPTV-Free Kurdish",Zarok TV (720p)
-https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ZoomNews.us@SD" tvg-logo="https://t4.ftcdn.net/jpg/03/88/22/21/360_F_388222175_D6PTsMoUyegpPJ63zvkecPsZAttc95mD.jpg" group-title="IPTV-Free Kurdish",Zoom News (720p)
-#EXTVLCOPT:http-referrer=https://zoomnews.info/
-https://live.zoomnews.info/live/Zoom_playlist.m3u8
-#EXTINF:-1 group-title="Shawazomed",Bask HD
-http://baskhd.ddns.net:40/live/baskhd/playlist.m3u8
-#EXTINF:-1 group-title="Shawazomed",Halabja TV
-http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
-#EXTINF:-1 group-title="Shawazomed",Kurdsat News TV
-https://kurdsat-news.akamaized.net/hls/stream_0.m3u8
-#EXTINF:-1 group-title="Shawazomed",Channel 8 TV
-https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
-#EXTINF:-1 group-title="Shawazomed",Kurdistan 24
-https://d1x82nydcxndze.cloudfront.net/live/index_720p25.m3u8
-#EXTINF:-1 group-title="Shawazomed",KURDMAX
-https://6476e46b58f91.streamlock.net/liveTrans/KURDB3388/chunklist_w2060950536.m3u8
-#EXTINF:-1 group-title="Shawazomed",Zarok TV
-https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+
 #EXTINF:-1 tvg-id="NRTSport.iq@HD" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="IPTV-org Sorani",NRT Sport
 https://andam.uk/ytlive/nrtsport/index.m3u8
-#EXTINF:-1 tvg-id="NRTSport.iq" tvg-name="NRT Sport" tvg-chno="10671" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="Dearbulut Sorani",NRT Sport
-https://andam.uk/ytlive/nrtsport/index.m3u8
-#EXTINF:-1 tvg-id="NRTSport.iq@HD" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="IPTV-Free Sorani",NRT Sport
-https://andam.uk/ytlive/nrtsport/index.m3u8
+
