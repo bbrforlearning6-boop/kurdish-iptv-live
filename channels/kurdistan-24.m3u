@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Kurdistan24.iq@SD" tvg-logo="https://i.imgur.com/9QWs2ms.png" group-title="News",Kurdistan 24 (720p)
+https://hlspackager.akamaized.net/live/DB/K24/HLS/K24-avc1_1500000=10001,mp4a_128000_eng=20000.m3u8
