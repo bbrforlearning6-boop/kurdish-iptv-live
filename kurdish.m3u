@@ -1,83 +1,83 @@
 #EXTM3U
-#EXTINF:-1 group-title="Kurdish",4Kurd
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fwww.aparatchi.com%2Fimages%2Fchanells-logo%2F4kurd.svg&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",4Kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Kurdish",Afarin TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F6MnXD7g.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Afarin TV
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Al Iraqia Kurdish
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fgateway.esite-lab.com%2Ffile-storage%2Fapi%2Fv1%2Fpublic%2Fuploads%2F2025%2F3%2F8%2F7a8a2548d8e5850e87066d2e573796189.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Al Iraqia Kurdish
 https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
-#EXTINF:-1 group-title="Kurdish",Amozhgary TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FsseqFsO.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Amozhgary TV
 https://app-live.org/live/3268334b/index.m3u8
-#EXTINF:-1 group-title="Kurdish",Atrak TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Ffa%2Fthumb%2F2%2F28%2FBojnourd_ATRAK_TV.svg%2F960px-Bojnourd_ATRAK_TV.svg.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Atrak TV
 https://ncdn.telewebion.ir/atrak/live/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",AVA Media
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Fassets%2Fa9259f18-b9f2-4aa0-86f0-8fba1f343e69&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",AVA Media
 https://ava002.xyz/upload/images/1080.m3u8
-#EXTINF:-1 group-title="Kurdish",Avar TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FJazFBkW.jpeg&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Avar TV
 https://avr.host247.net/live/AvarTv/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Channel 8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F40%2FChannel8corp.png%2F960px-Channel8corp.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Channel 8
 https://live.channel8.com/Channel8-Kurdish/index.m3u8
-#EXTINF:-1 group-title="Kurdish",Cira TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FYFnmSLW.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Cira TV
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
-#EXTINF:-1 group-title="Kurdish",Eman TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FQmgaPSi.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Eman TV
 https://avr.host247.net/live/emantv/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Farmoda TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fx4KCQlH.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Farmoda TV
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Gali Kurdistan TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FJd9DywP.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Gali Kurdistan TV
 https://live.host247.net/gk/gksat/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Ilke TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Filketv.com.tr%2Fwp-content%2Fuploads%2F2024%2F06%2Flogo.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Ilke TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 group-title="Kurdish",Jin TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F37ajg2j.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Jin TV
 https://live.jintv.org/medialive/jintv.m3u8
-#EXTINF:-1 group-title="Kurdish",Kirkuk Satellite TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FSPslJS4.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Kirkuk Satellite TV
 https://live.kirkuklive.live/hls/stream/index.m3u8
-#EXTINF:-1 group-title="Kurdish",Komala TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FD6KBLB8.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Komala TV
 https://komhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Kurdish",Kurd Channel
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FxPwzad9.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Kurd Channel
 https://kurdchhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Kurdish",Kurdistan 24
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F9QWs2ms.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Kurdistan 24
 https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
-#EXTINF:-1 group-title="Kurdish",Kurdistan TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FmjQptpc.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Kurdistan TV
 https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Kurdmax Kurmanji
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F5urcbM5.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Kurdmax Kurmanji
 https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Kurdmax Sorani
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FJkK8HG8.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Kurdmax Sorani
 https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Kurdsat
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FUAbSwYA.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Kurdsat
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 group-title="Kurdish",Kurdsat News
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FF3XRwkt.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Kurdsat News
 https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
-#EXTINF:-1 group-title="Kurdish",Mixkurdy
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FWHeH5i7.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Mixkurdy
 https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",NRT TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FuGKGtbW.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",NRT TV
 https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Nuçê TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fnucetv.net%2Fuploads%2Flogo%2Flogo_68ecf57b34eac2-88884691.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Nuçê TV
 https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
-#EXTINF:-1 group-title="Kurdish",Parwardayi Duhok
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fs9ky9YM.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Parwardayi Duhok
 https://parwarda.unitedmixmedia.tv/Parwardayi_Duhok/tracks-v2a1/mono.m3u8
-#EXTINF:-1 group-title="Kurdish",Payam TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FqySEibb.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Payam TV
 https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
-#EXTINF:-1 group-title="Kurdish",Rojava TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F42noysO.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Rojava TV
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
-#EXTINF:-1 group-title="Kurdish",Ronahi TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FJSvJpD8.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Ronahi TV
 https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
-#EXTINF:-1 group-title="Kurdish",Rudaw TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FZo3IWOn.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Rudaw TV
 https://live.rudaw.net/hls/rudaw-tv/master.m3u8
-#EXTINF:-1 group-title="Kurdish",Sercem TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fsercemtv.com.tr%2Fsercemlogo.jpg&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Sercem TV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:-1 group-title="Kurdish",Sterk TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FbIheNAI.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Sterk TV
 https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
-#EXTINF:-1 group-title="Kurdish",TRT Kurdi
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F79%2FTRT_Kurd%25C3%25AE_logo.svg%2F960px-TRT_Kurd%25C3%25AE_logo.svg.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",TRT Kurdi
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="Kurdish",Waar TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FrK0y02d.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Waar TV
 https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
-#EXTINF:-1 group-title="Kurdish",Welat TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213803648%3Fs%3D400%26u%3De27c09d39f813b9698de9c6559cbf7f196bf6fce%26v%3D4&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Welat TV
 https://stream.badinan.xyz/welat/tv/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",West Azerbaijan TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Ffa%2Fthumb%2F2%2F21%2FUrmia_TV.svg%2F960px-Urmia_TV.svg.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",West Azerbaijan TV
 https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Zagros 24
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fzagros24.net%2Fwp-content%2Fuploads%2F2026%2F04%2FZAGROS24-Pos-scaled.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Zagros 24
 https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
-#EXTINF:-1 group-title="Kurdish",Zagros TV
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F9Mspf32.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Zagros TV
 https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
-#EXTINF:-1 group-title="Kurdish",Zarok TV Kurmanji
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fo0eevnb.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Zarok TV Kurmanji
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 group-title="Kurdish",Zarok TV Sorani
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fo0eevnb.png&w=640&h=360&fit=contain&cbg=404852&bg=404852&output=png" group-title="Kurdish",Zarok TV Sorani
 https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8
